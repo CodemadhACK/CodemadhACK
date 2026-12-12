@@ -263,6 +263,8 @@ jobs:
               r"(<!-- STOCK-TABLE:START -->
 | SYMBOL | PRICE | CHANGE | STATUS |
 |:---|---:|---:|:---:|
+| **NIFTY 50** | ₹25,921.80 | +0.79% | 🟢 ▲ |
+| **BANK NIFTY** | ₹64,552.90 | +1.07% | 🟢 ▲ |
 | **RELIANCE** | ₹nan | +nan% | 🔴 ▼ |
 | **TCS** | ₹nan | +nan% | 🔴 ▼ |
 | **INFY** | ₹nan | +nan% | 🔴 ▼ |
@@ -271,6 +273,8 @@ jobs:
               f"<!-- STOCK-TABLE:START -->
 | SYMBOL | PRICE | CHANGE | STATUS |
 |:---|---:|---:|:---:|
+| **NIFTY 50** | ₹25,921.80 | +0.79% | 🟢 ▲ |
+| **BANK NIFTY** | ₹64,552.90 | +1.07% | 🟢 ▲ |
 | **RELIANCE** | ₹nan | +nan% | 🔴 ▼ |
 | **TCS** | ₹nan | +nan% | 🔴 ▼ |
 | **INFY** | ₹nan | +nan% | 🔴 ▼ |
@@ -300,6 +304,8 @@ jobs:
 > <!-- STOCK-TABLE:START -->
 | SYMBOL | PRICE | CHANGE | STATUS |
 |:---|---:|---:|:---:|
+| **NIFTY 50** | ₹25,921.80 | +0.79% | 🟢 ▲ |
+| **BANK NIFTY** | ₹64,552.90 | +1.07% | 🟢 ▲ |
 | **RELIANCE** | ₹nan | +nan% | 🔴 ▼ |
 | **TCS** | ₹nan | +nan% | 🔴 ▼ |
 | **INFY** | ₹nan | +nan% | 🔴 ▼ |
@@ -351,6 +357,8 @@ jobs:
 <!-- STOCK-TABLE:START -->
 | SYMBOL | PRICE | CHANGE | STATUS |
 |:---|---:|---:|:---:|
+| **NIFTY 50** | ₹25,921.80 | +0.79% | 🟢 ▲ |
+| **BANK NIFTY** | ₹64,552.90 | +1.07% | 🟢 ▲ |
 | **RELIANCE** | ₹nan | +nan% | 🔴 ▼ |
 | **TCS** | ₹nan | +nan% | 🔴 ▼ |
 | **INFY** | ₹nan | +nan% | 🔴 ▼ |
