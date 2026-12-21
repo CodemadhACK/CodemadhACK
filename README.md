@@ -263,22 +263,18 @@ jobs:
               r"(<!-- STOCK-TABLE:START -->
 | SYMBOL | PRICE | CHANGE | STATUS |
 |:---|---:|---:|:---:|
-| **NIFTY 50** | ₹25,562.55 | -0.65% | 🔴 ▼ |
-| **BANK NIFTY** | ₹62,906.95 | -1.57% | 🔴 ▼ |
-| **RELIANCE** | ₹1,235.50 | -0.84% | 🔴 ▼ |
-| **TCS** | ₹2,513.70 | -1.04% | 🔴 ▼ |
-| **INFY** | ₹1,115.00 | +1.47% | 🟢 ▲ |
-| **HDFCBANK** | ₹868.45 | -0.91% | 🔴 ▼ |
+| **RELIANCE** | ₹nan | +nan% | 🔴 ▼ |
+| **TCS** | ₹nan | +nan% | 🔴 ▼ |
+| **INFY** | ₹nan | +nan% | 🔴 ▼ |
+| **HDFCBANK** | ₹nan | +nan% | 🔴 ▼ |
 <!-- STOCK-TABLE:END -->)",
               f"<!-- STOCK-TABLE:START -->
 | SYMBOL | PRICE | CHANGE | STATUS |
 |:---|---:|---:|:---:|
-| **NIFTY 50** | ₹25,562.55 | -0.65% | 🔴 ▼ |
-| **BANK NIFTY** | ₹62,906.95 | -1.57% | 🔴 ▼ |
-| **RELIANCE** | ₹1,235.50 | -0.84% | 🔴 ▼ |
-| **TCS** | ₹2,513.70 | -1.04% | 🔴 ▼ |
-| **INFY** | ₹1,115.00 | +1.47% | 🟢 ▲ |
-| **HDFCBANK** | ₹868.45 | -0.91% | 🔴 ▼ |
+| **RELIANCE** | ₹nan | +nan% | 🔴 ▼ |
+| **TCS** | ₹nan | +nan% | 🔴 ▼ |
+| **INFY** | ₹nan | +nan% | 🔴 ▼ |
+| **HDFCBANK** | ₹nan | +nan% | 🔴 ▼ |
 <!-- STOCK-TABLE:END -->",
               content, flags=re.DOTALL
           )
@@ -304,12 +300,10 @@ jobs:
 > <!-- STOCK-TABLE:START -->
 | SYMBOL | PRICE | CHANGE | STATUS |
 |:---|---:|---:|:---:|
-| **NIFTY 50** | ₹25,562.55 | -0.65% | 🔴 ▼ |
-| **BANK NIFTY** | ₹62,906.95 | -1.57% | 🔴 ▼ |
-| **RELIANCE** | ₹1,235.50 | -0.84% | 🔴 ▼ |
-| **TCS** | ₹2,513.70 | -1.04% | 🔴 ▼ |
-| **INFY** | ₹1,115.00 | +1.47% | 🟢 ▲ |
-| **HDFCBANK** | ₹868.45 | -0.91% | 🔴 ▼ |
+| **RELIANCE** | ₹nan | +nan% | 🔴 ▼ |
+| **TCS** | ₹nan | +nan% | 🔴 ▼ |
+| **INFY** | ₹nan | +nan% | 🔴 ▼ |
+| **HDFCBANK** | ₹nan | +nan% | 🔴 ▼ |
 <!-- STOCK-TABLE:END -->
 > ```
 
@@ -357,12 +351,10 @@ jobs:
 <!-- STOCK-TABLE:START -->
 | SYMBOL | PRICE | CHANGE | STATUS |
 |:---|---:|---:|:---:|
-| **NIFTY 50** | ₹25,562.55 | -0.65% | 🔴 ▼ |
-| **BANK NIFTY** | ₹62,906.95 | -1.57% | 🔴 ▼ |
-| **RELIANCE** | ₹1,235.50 | -0.84% | 🔴 ▼ |
-| **TCS** | ₹2,513.70 | -1.04% | 🔴 ▼ |
-| **INFY** | ₹1,115.00 | +1.47% | 🟢 ▲ |
-| **HDFCBANK** | ₹868.45 | -0.91% | 🔴 ▼ |
+| **RELIANCE** | ₹nan | +nan% | 🔴 ▼ |
+| **TCS** | ₹nan | +nan% | 🔴 ▼ |
+| **INFY** | ₹nan | +nan% | 🔴 ▼ |
+| **HDFCBANK** | ₹nan | +nan% | 🔴 ▼ |
 <!-- STOCK-TABLE:END -->
 
 ---
